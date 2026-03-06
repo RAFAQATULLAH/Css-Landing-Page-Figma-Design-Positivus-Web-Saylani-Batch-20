@@ -247,3 +247,36 @@ li a{
     border-radius: 12px;
     background-color: #191A23;
 }
+.caseStudies{
+    margin-top: 60px;
+    margin-bottom: 60px;
+   height: 326px;
+   width: 100%;
+   border-radius: 45px;
+   background-color: #191A23;
+}
+.caseBlock{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 70px 60px;
+}
+.casetext1 ,.casetext2, .casetext3{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.casetext1 p,.casetext2 p, .casetext3 p{
+    color: #ffffff;
+    font-family: var(--font);
+    font-size: 18px;
+    line-height: 100%;
+    font-weight: 400;
+    width: 286px;
+    height: 115px;
+}
+.casetext1 a,.casetext2 a, .casetext3 a{
+    text-decoration: none;
+    color: var(--color);
+}
