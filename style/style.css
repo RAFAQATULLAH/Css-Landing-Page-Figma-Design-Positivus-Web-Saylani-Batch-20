@@ -1,0 +1,249 @@
+/* variables  */
+:root {
+    --color: #B9FF66;
+    --font:"Space Grotesk", sans-serif;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+/* main */
+.main{
+    width: 100vw;
+    padding-top: 40px;
+}
+/* Header  */
+.header{
+    width: 88%;
+    margin: 0% auto;
+    height: 771px;
+}
+/* Navbar  */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    width: 219.54px;
+}
+.navlinks{
+    display: flex;
+    align-items: center;
+    width: 811px;
+    justify-content: space-between;
+}
+.navlinks ul{
+    display: flex;
+    justify-content: space-between;
+    width: 580px;
+}
+.navlinks ul li{
+    list-style: none;
+}
+li a{
+    text-decoration: none;
+    color: #000000;
+}
+.navbar button{
+    padding: 20px 35px;
+    color: #000000;
+    border-radius: 12px;
+    background-color: white;
+}
+
+/* Hero Section  */
+
+.hero{
+    margin: 45px 0px;
+    width: 100%;
+    height: 515px;
+}
+.herocontent{
+    display: flex;
+    margin: 0% auto;
+    justify-content: space-between;
+}
+.alobrat{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 531px;
+    height: 481px;
+}
+.alobrat h1{
+    font-size: 60px;
+    width: 531px;
+    height: 231px;
+    font-family: var(--font);
+}
+.alobrat p{
+    width: 498px;
+    height: 112px;
+    line-height: 28px;
+    font-size: 20px;
+     font-family: var(--font);
+}
+.alobrat button{
+    width: 264px;
+    height: 68px;
+    padding: 20px 35px;
+    font-size: 20px;
+    color: white;
+    border-radius: 12px;
+    background-color: #191A23;
+}
+.alobrat .heroimg{
+    height: 515px;
+    width: 600.46px;
+}
+.companies{
+    display: flex;
+    height: 48px;
+    justify-content: space-between;
+}
+
+/* Content style  */
+.content{
+    width: 88%;
+    margin: 0% auto;
+}
+.heading{
+    display: flex;
+    gap: 40PX;
+    height:51px;
+    align-items: center;
+}
+.heading h1{
+    background-color: var(--color);
+}
+.heading p{
+    font-size: 18px;
+     font-family: var(--font);
+     line-height: 100%;
+     color: #000000;
+     width: 580px;
+}
+/* Boxes Style  */
+.boxes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.box1 a,.box2 a{
+    text-decoration: none;
+    color: #191A23;
+}
+.box1{
+    width: 40%;
+    height: calc(45%/50.03);
+    padding: 50px;
+    background-color: #F3F3F3;
+    border: 1px solid #191A23;
+    border-radius: 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top:40px;
+}
+.box1 .text{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 210px;
+    width: 221px;
+
+}
+.box2 .text{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 210px;
+    width: 209px;
+
+}
+.box2{
+    width: 40%;
+    height: calc(45%/50.03);
+    padding: 50px;
+    border-radius: 45px;
+    display: flex;
+    background-color: var(--color);
+    border: 1px solid #191A23;
+    justify-content: space-between;
+    align-items: center;
+    margin-top:40px;
+}
+.box3{
+    width: 40%;
+    height: calc(45%/50.03);
+    padding: 50px;
+    border-radius: 45px;
+    display: flex;
+    background-color: #191A23;
+    border: 1px solid #191A23;
+    justify-content: space-between;
+    align-items: center;
+    margin-top:40px;
+}
+.box3 .text{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 210px;
+    width: 197px;
+
+}
+.box1 h1{
+    background-color: var(--color);
+    font-family:var(--font)
+}
+.box3 h1,.box2 h1{
+    background-color: #F3F3F3 ;
+    font-family:var(--font)
+}
+.box3 a{
+     text-decoration: none;
+     color: #F3F3F3;
+}
+
+/* Free proposel styling  */
+
+.freeprop{
+    height: 394px;
+}
+.freecontent{
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 347px;
+    border-radius: 45px;
+    background-color:#F3F3F3 ;
+}
+.freetext{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 500px;
+    height: 227px;
+    padding-left: 60px;
+}
+.freetext p ,.freetext h1{
+    font-family: var(--font);
+}
+.freeimg{
+    padding-right: 60px;
+}
+.freetext button{
+    width: 280px;
+    height: 68px;
+    padding: 20px 35px;
+    font-size: 20px;
+    color: white;
+    border-radius: 12px;
+    background-color: #191A23;
+}
