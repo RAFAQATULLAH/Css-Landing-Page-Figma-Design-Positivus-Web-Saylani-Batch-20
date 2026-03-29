@@ -4,28 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Positivus</title>
-    <style>
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk&display=swap');
-</style>
     <link rel="stylesheet" href="./style/style.css">
 </head>
 <body>
-    <!-- https://www.figma.com/design/wlsMnxwIAHb64Hj35owchN/Assignment?node-id=25-145&p=f&t=zvDZlWsTH0q9VeYC-0 -->
     <div class="main">
         <div class="header">
-            <div class="navbar">
-                <div class="logo"><img src="./assets/Frame 9.png" alt="logo"></div>
-                <div class="navlinks">
+            <!-- NAVBAR -->
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="./assets/Frame 9.png" alt="Positivus logo">
+                </div>
+
+                <!-- Hamburger button for mobile -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <div class="navlinks" id="navlinks">
                     <ul>
                         <li><a href="#">About Us</a></li>
                         <li><a href="#">Services</a></li>
                         <li><a href="#">Use Cases</a></li>
                         <li><a href="#">Pricing</a></li>
-                        <li><a href="#">Bloging</a></li>
+                        <li><a href="#">Blog</a></li>
                     </ul>
                     <button>Request a quote</button>
                 </div>
-            </div>
+            </nav>
+
+            <!-- HERO -->
             <div class="hero">
                 <div class="herocontent">
                     <div class="alobrat">
@@ -34,69 +43,78 @@
                         <button>Book A Consultation</button>
                     </div>
                     <div class="heroimg">
-                        <img src="./assets/Illustration.png" alt="Image">
+                        <img src="./assets/Illustration.png" alt="Digital marketing illustration">
                     </div>
                 </div>
             </div>
+
+            <!-- COMPANY LOGOS -->
             <div class="companies">
-                <div class="1company"><img src="./assets/Company logo.png" alt="logo1"></div>
-                <div class="2company"><img src="./assets/Company logo (1).png" alt="Logo2"></div>
-                <div class="3company"><img src="./assets/Company logo (2).png" alt="Logo3"></div>
-                <div class="4company"><img src="./assets/Company logo (3).png" alt="Logo4"></div>
-                <div class="5company"><img src="./assets/Company logo (4).png" alt="Logo5"></div>
-                <div class="6company"><img src="./assets/Company logo (5).png" alt="Logo6"></div>
+                <img src="./assets/Company logo.png" alt="Company logo 1">
+                <img src="./assets/Company logo (1).png" alt="Company logo 2">
+                <img src="./assets/Company logo (2).png" alt="Company logo 3">
+                <img src="./assets/Company logo (3).png" alt="Company logo 4">
+                <img src="./assets/Company logo (4).png" alt="Company logo 5">
+                <img src="./assets/Company logo (5).png" alt="Company logo 6">
             </div>
         </div>
-       <div class="content">
+
+        <!-- CONTENT -->
+        <div class="content">
+
+            <!-- Services heading -->
             <div class="heading">
                 <h1>Services</h1>
                 <p>At our digital marketing agency, we offer a range of services to help businesses grow and succeed online. These services include:</p>
             </div>
 
+            <!-- Service Boxes -->
             <div class="boxes">
-                 <div class="box1">
+                <div class="box1">
                     <div class="text">
-                        <h1>Search engine optimization</h1>
-                        <a href="#"><img src="./assets/Ellipse 1.png" alt="img">Learn More</a>
+                        <h1>Search Engine Optimization</h1>
+                        <a href="#"><img src="./assets/Ellipse 1.png" alt="">Learn More</a>
                     </div>
-                    <div class="img"><img src="./assets/tokyo-magnifier-web-search-with-elements 2.png" alt="img"></div>
+                    <div class="img"><img src="./assets/tokyo-magnifier-web-search-with-elements 2.png" alt="SEO illustration"></div>
                 </div>
                 <div class="box2">
                     <div class="text">
-                        <h1>Pay-per-click advertising</h1>
-                        <a href="#"><img src="./assets/Ellipse 1.png" alt="img">Learn More</a>
+                        <h1>Pay-per-click Advertising</h1>
+                        <a href="#"><img src="./assets/Ellipse 1.png" alt="">Learn More</a>
                     </div>
-                    <div class="img"><img src="./assets/tokyo-selecting-a-value-in-the-browser-window 1.png" alt="img"></div>
+                    <div class="img"><img src="./assets/tokyo-selecting-a-value-in-the-browser-window 1.png" alt="PPC illustration"></div>
                 </div>
                 <div class="box3">
                     <div class="text">
                         <h1>Social Media Marketing</h1>
-                        <a href="#"><img src="./assets/Icon.png" alt="img">Learn More</a>
+                        <a href="#"><img src="./assets/Icon.png" alt="">Learn More</a>
                     </div>
-                    <div class="img"><img src="./assets/tokyo-browser-window-with-emoticon-likes-and-stars-around 2.png" alt="img"></div>
+                    <div class="img"><img src="./assets/tokyo-browser-window-with-emoticon-likes-and-stars-around 2.png" alt="Social media illustration"></div>
                 </div>
                 <div class="box1">
                     <div class="text">
                         <h1>Email Marketing</h1>
-                        <a href="#"><img src="./assets/Ellipse 1.png" alt="img">Learn More</a>
+                        <a href="#"><img src="./assets/Ellipse 1.png" alt="">Learn More</a>
                     </div>
-                    <div class="img"><img src="./assets/tokyo-sending-messages-from-one-place-to-another 1.png" alt="img"></div>
+                    <div class="img"><img src="./assets/tokyo-sending-messages-from-one-place-to-another 1.png" alt="Email illustration"></div>
                 </div>
                 <div class="box2">
                     <div class="text">
                         <h1>Content Creation</h1>
-                        <a href="#"><img src="./assets/Ellipse 1.png" alt="img">Learn More</a>
+                        <a href="#"><img src="./assets/Ellipse 1.png" alt="">Learn More</a>
                     </div>
-                    <div class="img"><img src="./assets/tokyo-many-browser-windows-with-different-information 1.png" alt="img"></div>
+                    <div class="img"><img src="./assets/tokyo-many-browser-windows-with-different-information 1.png" alt="Content illustration"></div>
                 </div>
                 <div class="box3">
                     <div class="text">
-                        <h1>Analytics and  Tracking</h1>
-                        <a href="#"><img src="./assets/Icon.png" alt="img">Learn More</a>
+                        <h1>Analytics and Tracking</h1>
+                        <a href="#"><img src="./assets/Icon.png" alt="">Learn More</a>
                     </div>
-                    <div class="img"><img src="./assets/tokyo-volumetric-analytics-of-different-types-in-web-browsers 2.png" alt="img"></div>
+                    <div class="img"><img src="./assets/tokyo-volumetric-analytics-of-different-types-in-web-browsers 2.png" alt="Analytics illustration"></div>
                 </div>
             </div>
+
+            <!-- FREE PROPOSAL -->
             <div class="freeprop">
                 <div class="freecontent">
                     <div class="freetext">
@@ -105,39 +123,290 @@
                         <button>Get your free proposal</button>
                     </div>
                     <div class="freeimg">
-                        <img src="./assets/Frame 19.png" alt="Img">
+                        <img src="./assets/Frame 19.png" alt="Proposal illustration">
                     </div>
                 </div>
             </div>
+
+            <!-- Case Studies heading -->
             <div class="heading">
                 <h1>Case Studies</h1>
                 <p>Explore Real-Life Examples of Our Proven Digital Marketing Success through Our Case Studies</p>
             </div>
+
+            <!-- CASE STUDIES -->
             <div class="caseStudies">
                 <div class="caseBlock">
                     <div class="casetext1">
                         <p>For a local restaurant, we implemented a targeted PPC campaign that resulted in a 50% increase in website traffic and a 25% increase in sales.</p>
-                        <a href="#">Learn More <img src="./assets/Icon (1).png" alt="Img"></a>
+                        <a href="#">Learn More <img src="./assets/Icon (1).png" alt="Arrow"></a>
                     </div>
-                    <img src="./assets/Line 3.png" alt="Line">
+                    <div class="case-divider"></div>
                     <div class="casetext2">
-                        <p>For a local restaurant, we implemented a targeted PPC campaign that resulted in a 50% increase in website traffic and a 25% increase in sales.</p>
-                        <a href="#">Learn More <img src="./assets/Icon (1).png" alt="Img"></a>
+                        <p>For a B2B software company, we developed an SEO strategy that resulted in a first-page ranking for key terms and a 40% increase in organic traffic.</p>
+                        <a href="#">Learn More <img src="./assets/Icon (1).png" alt="Arrow"></a>
                     </div>
-                    <img src="./assets/Line 3.png" alt="Line">
+                    <div class="case-divider"></div>
                     <div class="casetext3">
-                        <p>For a local restaurant, we implemented a targeted PPC campaign that resulted in a 50% increase in website traffic and a 25% increase in sales.</p>
-                        <a href="#">Learn More <img src="./assets/Icon (1).png" alt="Img"></a> 
+                        <p>For a national retail chain, we created a social media campaign that increased brand awareness and engagement, resulting in a 25% increase in foot traffic.</p>
+                        <a href="#">Learn More <img src="./assets/Icon (1).png" alt="Arrow"></a>
                     </div>
                 </div>
             </div>
-            <div class="heading">
-                <h1>Our Working Process </h1>
-                <p style="width: 292px;">Step-by-Step Guide to Achieving Your Business Goals</p>
-            </div>
-       </div>
 
+            <!-- Process heading -->
+            <div class="heading">
+                <h1>Our Working Process</h1>
+                <p>Step-by-Step Guide to Achieving Your Business Goals</p>
+            </div>
+
+            <!-- PROCESSES -->
+            <div class="processes">
+                <div class="process-pro1">
+                    <div class="process-top">
+                        <div class="process-heading">
+                            <h1>01</h1>
+                            <p>Consultation</p>
+                        </div>
+                        <div class="process-img">
+                            <img src="./assets/Plus icon.png" alt="Toggle">
+                        </div>
+                    </div>
+                    <div class="process-para">
+                        <p>During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.</p>
+                    </div>
+                </div>
+                <div class="process">
+                    <div class="process-heading">
+                        <h1>02</h1>
+                        <p>Research and Strategy Development</p>
+                    </div>
+                    <div class="process-img">
+                        <img src="./assets/Plus icon (1).png" alt="Expand">
+                    </div>
+                </div>
+                <div class="process">
+                    <div class="process-heading">
+                        <h1>03</h1>
+                        <p>Implementation</p>
+                    </div>
+                    <div class="process-img">
+                        <img src="./assets/Plus icon (1).png" alt="Expand">
+                    </div>
+                </div>
+                <div class="process">
+                    <div class="process-heading">
+                        <h1>04</h1>
+                        <p>Monitoring and Optimization</p>
+                    </div>
+                    <div class="process-img">
+                        <img src="./assets/Plus icon (1).png" alt="Expand">
+                    </div>
+                </div>
+                <div class="process">
+                    <div class="process-heading">
+                        <h1>05</h1>
+                        <p>Reporting and Communication</p>
+                    </div>
+                    <div class="process-img">
+                        <img src="./assets/Plus icon (1).png" alt="Expand">
+                    </div>
+                </div>
+                <div class="process">
+                    <div class="process-heading">
+                        <h1>06</h1>
+                        <p>Continual Improvement</p>
+                    </div>
+                    <div class="process-img">
+                        <img src="./assets/Plus icon (1).png" alt="Expand">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team heading -->
+            <div class="heading">
+                <h1>Team</h1>
+                <p>Meet the skilled and experienced team behind our successful digital marketing strategies</p>
+            </div>
+
+            <!-- TEAM -->
+            <div class="team">
+                <div class="member">
+                    <div class="member-top">
+                        <img src="./assets/Picture.png" alt="John Smith">
+                        <div class="member-info">
+                            <h3>John Smith</h3>
+                            <p>CEO & Founder</p>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="member-bottom">
+                        <p>10+ years of experience in digital marketing. Expertise in SEO, PPC, and content strategy</p>
+                    </div>
+                </div>
+
+                <div class="member">
+                    <div class="member-top">
+                        <img src="./assets/Mask group.png" alt="Jane Doe">
+                        <div class="member-info">
+                            <h3>Jane Doe</h3>
+                            <p>Director of Operations</p>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="member-bottom">
+                        <p>7+ years of experience in project management and team leadership</p>
+                    </div>
+                </div>
+
+                <div class="member">
+                    <div class="member-top">
+                        <img src="./assets/Picture (1).png" alt="Michael Brown">
+                        <div class="member-info">
+                            <h3>Michael Brown</h3>
+                            <p>SEO Specialist</p>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="member-bottom">
+                        <p>Expert in search engine optimization and technical SEO strategies</p>
+                    </div>
+                </div>
+
+                <div class="member">
+                    <div class="member-top">
+                        <img src="./assets/Mask group (1).png" alt="Emily Johnson">
+                        <div class="member-info">
+                            <h3>Emily Johnson</h3>
+                            <p>PPC Specialist</p>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="member-bottom">
+                        <p>3+ years of experience in paid search advertising. Skilled in campaign management and performance analysis</p>
+                    </div>
+                </div>
+
+                <div class="member">
+                    <div class="member-top">
+                        <img src="./assets/Picture (2).png" alt="Brian Williams">
+                        <div class="member-info">
+                            <h3>Brian Williams</h3>
+                            <p>Social Media Specialist</p>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="member-bottom">
+                        <p>4+ years of experience in social media marketing. Proficient in creating and scheduling content, analyzing metrics, and building engagement</p>
+                    </div>
+                </div>
+
+                <div class="member">
+                    <div class="member-top">
+                        <img src="./assets/Mask group (2).png" alt="Sarah Kim">
+                        <div class="member-info">
+                            <h3>Sarah Kim</h3>
+                            <p>Content Creator</p>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="member-bottom">
+                        <p>2+ years of experience in writing and editing. Skilled in creating compelling, SEO-optimized content for various industries</p>
+                    </div>
+                </div>
+
+                <div class="team-button">
+                    <button>See All Team</button>
+                </div>
+            </div>
+
+            <!-- Contact heading -->
+            <div class="heading">
+                <h1>Contact Us</h1>
+                <p>Connect with Us: Let's Discuss Your Digital Marketing Needs</p>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="contact">
+                <div class="contact-left">
+                    <div class="radio" style="margin-bottom: 5px;">
+                        <label><input type="radio" name="contact" checked> Say Hi</label>
+                        <label><input type="radio" name="contact"> Get a Quote</label>
+                    </div>
+                    <div style="display:flex; flex-direction:column; gap:15px; margin-top:15px;">
+                        <input type="text" placeholder="Name">
+                        <input type="email" placeholder="Email">
+                        <textarea placeholder="Message"></textarea>
+                        <button>Send Message</button>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <img src="./assets/Illustration (1).png" alt="Contact illustration">
+                </div>
+            </div>
+
+        </div><!-- end .content -->
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <img src="./assets/Logo.png" alt="Positivus logo">
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Use Cases</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <img src="./assets/Social icon.png" alt="LinkedIn">
+                    <img src="./assets/Social icon (1).png" alt="Facebook">
+                    <img src="./assets/Social icon (2).png" alt="Twitter">
+                </div>
+            </div>
+
+            <div class="footer-middle">
+                <div class="contact-info">
+                    <p>Email: info@positivus.com</p>
+                    <p>Phone: 123-456-789</p>
+                    <p>Address: Karachi, Pakistan</p>
+                </div>
+                <div class="subscribe">
+                    <input type="email" placeholder="Enter your email">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="footer-bottom">
+                <p>© 2026 Positivus. All Rights Reserved</p>
+            </div>
         </div>
-        
+
+    </div><!-- end .main -->
+
+    <script>
+        // Mobile hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navlinks = document.getElementById('navlinks');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('open');
+            navlinks.classList.toggle('open');
+        });
+
+        // Close menu when a link is clicked
+        navlinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('open');
+                navlinks.classList.remove('open');
+            });
+        });
+    </script>
 </body>
 </html>
